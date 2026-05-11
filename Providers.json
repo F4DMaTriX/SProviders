@@ -1,0 +1,14 @@
+{
+    "activeProviders": [
+        "SflixProvider",
+        "SerienStreamProvider",
+        "AnimeWorldProvider",
+        "StreamingCommunityProvider",
+        "CuevanaEuProvider",
+        "FilmPalastProvider",
+        "AnimeFlvProvider",
+        "RidomoviesProvider"
+    ],
+    "updatedAt": 1700000000000,
+    "minimumAppVersion": "1.0.0"
+}
